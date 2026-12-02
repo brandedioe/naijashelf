@@ -1,0 +1,38 @@
+# NaijaShelf stores config — copy to stores.yaml and fill in. NEVER commit stores.yaml.
+# Secrets come from environment variables (see .env.example) using ${VAR} syntax.
+# One entry per store. `type` is one of: woocommerce | obejor | omnimart
+
+stores:
+  # --- WooCommerce (WordPress) store — official REST API, no browser needed ---
+  my-woo-store:
+    type: woocommerce
+    url: https://example-shop.com
+    consumer_key: ${WC_CONSUMER_KEY}
+    consumer_secret: ${WC_CONSUMER_SECRET}
+    # Optional: only needed to upload LOCAL image files (remote image URLs work without these)
+    wp_user: ${WP_USER}
+    wp_app_password: ${WP_APP_PASSWORD}
+    # Create categories/tags that don't exist yet (default: true)
+    auto_create_terms: true
+
+  # --- Obejor-style custom admin — Playwright browser automation ---
+  obejor:
+    type: obejor
+    # Base URL of the admin panel (the public storefront is derived from it where needed)
+    base_url: https://app.obejorcomputers.com
+    frontend_url: https://obejorcomputers.com
+    # Saved browser session from `naijashelf login --store obejor` (never commit this file)
+    auth_file: auth_state.json
+    headless: false
+
+  # --- OmniMart (GeniusDevs Laravel eCommerce CMS) ---
+  # Primary route: generate a CSV in OmniMart's import format and upload it in the
+  # OmniMart admin (Admin > Products > CSV Upload). No login needed for that route.
+  # Fallback route: browser automation of the Add Product form (mode: browser).
+  my-omnimart-store:
+    type: omnimart
+    mode: csv
+    base_url: https://example-omnimart-store.com
+    # Only used when mode is `browser`
+    auth_file: .omnimart_auth.json
+    headless: false
