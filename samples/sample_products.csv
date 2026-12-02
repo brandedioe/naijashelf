@@ -1,0 +1,25 @@
+title,category,brand,regular_price,discount_type,discount_value,short_description,description,learn_more_url,video_link,tags,synonyms,sku,stock_quantity,weight,thumbnail_path,gallery_paths,status
+Solar Power Bank 20000mAh,Phone Accessories,SunVolt,18500,percent,10,"### Key Features
+- 20000mAh capacity charges a phone 4-5 times
+- Built-in solar panel trickle-charges on the go
+- Dual USB output plus USB-C input","### Overview
+A rugged 20000mAh power bank with a solar panel for outdoor use. Charges phones, tablets and earbuds.
+### In the box
+- Power bank
+- USB-C cable
+- Quick start guide",,https://www.youtube.com/watch?v=sample-video,"power bank,solar,20000mah","solar charger,portable charger",SV-PB20K-001,40,0.35,images/solar-power-bank.jpg,,draft
+Aurora Wireless Earbuds,Audio > Earbuds,EchoWave,24999,,,"### Key Features
+- True wireless with charging case
+- 24 hours total playtime
+- Bluetooth 5.3 with low latency mode","### Overview
+Lightweight true wireless earbuds with a pocket charging case and clear call microphones.",,,"earbuds,wireless,bluetooth","wireless earbuds,bluetooth earbuds",EW-AUR-002,25,0.08,images/earbuds.jpg,images/earbuds-side.jpg,draft
+Trailblazer Laptop Stand,Computer Accessories,DeskForge,12999,flat,2000,"### Key Features
+- Folds flat for travel
+- Holds laptops up to 17 inches
+- Aluminium build with non-slip pads","### Overview
+A folding aluminium laptop stand that lifts the screen to eye level and keeps airflow under the laptop.",,,"laptop stand,desk,ergonomic","laptop riser,desk stand",DF-TB-003,60,0.9,images/laptop-stand.jpg,,draft
+Nimbus Mini Bluetooth Speaker,Audio > Speakers,EchoWave,15999,,,"### Key Features
+- Room-filling sound from a palm-sized speaker
+- 12 hours playtime
+- Splash resistant","### Overview
+A small Bluetooth speaker with big sound, made for desks, kitchens and small gatherings.",,,"speaker,bluetooth,mini","bluetooth speaker,portable speaker",EW-NIM-004,30,0.45,images/speaker.jpg,,publish
