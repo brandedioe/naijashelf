@@ -1,0 +1,14 @@
+# NaijaShelf — never commit these
+auth_state.json
+*.state.json
+.env
+stores.yaml
+*_results.csv
+*_summary.txt
+*_omnimart.csv
+.naijashelf-cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
