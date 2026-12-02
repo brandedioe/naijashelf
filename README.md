@@ -151,7 +151,6 @@ naijashelf/            # the package
     obejor.py          # Playwright custom-admin automation
 samples/               # fictional sample CSV + images
 tests/                 # unit tests (mocked HTTP, no live calls)
-reference/obejor-original/   # the original obejor_bot code, for reference only
 ```
 
 ## What this is NOT (Phase 1 scope)
